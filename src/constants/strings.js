@@ -1,0 +1,22 @@
+export const STRINGS = {
+  LOGIN_TITLE: 'Square Events API Login',
+  API_KEY_LABEL: 'Square API Key:',
+  API_KEY_PLACEHOLDER: 'Enter your Square API key',
+  LOGIN_BUTTON: 'Login',
+  DASHBOARD_TITLE: 'Square Events Dashboard',
+  LOGOUT_BUTTON: 'Logout',
+  FETCH_EVENTS_BUTTON: 'Fetch Events',
+  FETCHING_BUTTON: 'Fetching...',
+  NO_EVENTS: 'No events found in the last 28 days.',
+  EVENTS_COUNT: 'Events',
+  EVENT_ID: 'Event ID:',
+  CREATED: 'Created:',
+  MERCHANT_ID: 'Merchant ID:',
+  LOCATION_ID: 'Location ID:',
+  EVENT_DATA: 'Event Data',
+  DOWNLOAD_USERS: 'Download Users',
+  DOWNLOADING: 'Downloading...',
+  ERROR_PREFIX: 'Error:',
+  INVALID_API_KEY: 'Please enter a valid Square API key',
+  API_ERROR: 'Failed to connect to Square API. Please check your API key and try again.'
+};
